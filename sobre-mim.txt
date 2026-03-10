@@ -1,0 +1,20 @@
+Meu nome é Isabelly Cecília da Cruz Vieira.
+ 
+Sou estudante de engenharia de software e estou começando na área de desenvolvimento.
+Tenho interesse principalmente em desenvolvimento Frontend.
+ 
+Tecnologias que estou aprendendo
+- HTML
+- CSS
+- Javascript
+- Python
+ 
+Objetivos
+- Aprender mais sobre desenvolvimento web
+- Criar projetos para melhorar minhas habilidades
+- Construir um portfólio no GitHub
+
+Interesses
+- Frontend
+- Interfaces bonitas e organizadas
+- Experiência do usuário (UI/UX)
