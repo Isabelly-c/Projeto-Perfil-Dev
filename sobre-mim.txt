@@ -18,3 +18,5 @@ Interesses
 - Frontend
 - Interfaces bonitas e organizadas
 - Experiência do usuário (UI/UX)
+
+link do repositório: https://github.com/Isabelly-c/Projeto-Perfil-Dev
